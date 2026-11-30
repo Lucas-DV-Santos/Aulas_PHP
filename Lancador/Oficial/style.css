@@ -1,0 +1,232 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #090b0f;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 950px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.subtitle {
+    color: #e10600;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin: 12px 0;
+}
+
+header p {
+    color: #777d88;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.race-panel {
+    background: #14171e;
+    border: 1px solid #292e38;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #a0a5af;
+    margin-bottom: 45px;
+}
+
+.live-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #4ade80;
+    font-size: 10px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+
+    background: #4ade80;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #4ade80;
+}
+
+.lights-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    background: #08090c;
+    border: 1px solid #252a33;
+    border-radius: 15px;
+
+    padding: 35px 20px;
+}
+
+.light {
+    width: clamp(45px, 10vw, 105px);
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+
+    background: #250b0d;
+    border: 5px solid #391012;
+
+    box-shadow: inset 0 0 15px #000;
+
+    transition: background 0.15s, box-shadow 0.15s;
+}
+
+.light.active {
+    background: #ff1010;
+    border-color: #ff3838;
+
+    box-shadow:
+        0 0 15px #ff0000,
+        0 0 35px rgba(255, 0, 0, 0.8),
+        inset 0 0 12px #ffaaaa;
+}
+
+.status {
+    text-align: center;
+    margin: 35px 0;
+
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+
+    color: #a0a5af;
+}
+
+.status.running {
+    color: #ff3838;
+}
+
+.status.finished {
+    color: #4ade80;
+}
+
+.status.error {
+    color: #ff5555;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#startButton {
+    background: #e10600;
+    color: white;
+}
+
+#startButton:hover {
+    background: #ff2525;
+    transform: translateY(-2px);
+}
+
+#resetButton {
+    background: #292e38;
+    color: white;
+}
+
+#resetButton:hover {
+    background: #3c424e;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+
+    color: #555b65;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+
+    .race-panel {
+        padding: 20px;
+    }
+
+    .lights-container {
+        gap: 8px;
+        padding: 25px 10px;
+    }
+
+    .light {
+        border-width: 3px;
+    }
+
+    .panel-header {
+        margin-bottom: 25px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    footer {
+        gap: 10px;
+        flex-direction: column;
+        text-align: center;
+    }
+}

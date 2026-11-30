@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>F1 - Starting Lights</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <span class="subtitle">RACE CONTROL SYSTEM</span>
+            <h1>STARTING LIGHTS</h1>
+            <p>Formula Racing Launch Simulator</p>
+        </header>
+
+        <section class="race-panel">
+
+            <div class="panel-header">
+
+                <span>START SEQUENCE</span>
+
+                <span class="live-indicator">
+                    <span class="live-dot"></span>
+                    SYSTEM READY
+                </span>
+
+            </div>
+
+            <div class="lights-container">
+
+                <div class="light" id="light1"></div>
+                <div class="light" id="light2"></div>
+                <div class="light" id="light3"></div>
+                <div class="light" id="light4"></div>
+                <div class="light" id="light5"></div>
+
+            </div>
+
+            <div class="status" id="status">
+                AGUARDANDO ARDUINO
+            </div>
+
+            <div class="buttons">
+
+                <button id="startButton">
+                    INICIAR LARGADA
+                </button>
+
+                <button id="resetButton">
+                    RESET
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <span>F1 STARTING LIGHTS SIMULATOR</span>
+            <span>ARDUINO CONNECTED</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
