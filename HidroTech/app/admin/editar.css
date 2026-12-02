@@ -1,0 +1,113 @@
+.procurarUsuario{
+    background-color: #cde5ff;
+    width: 100%;
+    height: 100px;
+    margin-top: 30px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.selectusuario{
+    width: 80%;
+    height: 40px;
+}
+
+.procurarUsuario button{
+    margin-left: 30px;
+    padding: 10px;
+    width: 150px;
+    color: white;
+    background-color: darkblue;
+    border-radius: 10px;
+}
+
+.procurarUsuario button:hover{
+    cursor: pointer;
+}
+
+.editarUsuario {
+    background-color: #cfe5fa;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 20px;
+}
+
+.editarUsuario h2 {
+    color: #173b5c;
+    margin: 0 0 25px 0;
+    font-size: 25px;
+}
+
+.formEditar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.campoEditar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campoEditar label {
+    color: #173b5c;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.campoEditar input,
+.campoEditar select {
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #a9c9e8;
+    border-radius: 9px;
+    background-color: white;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.campoEditar input:focus,
+.campoEditar select:focus {
+    border-color: #287fc1;
+}
+
+.botoesEditar {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.botoesEditar button {
+    height: 43px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btnSalvar {
+    background-color: #2478b9;
+    color: white;
+}
+
+.btnSalvar:hover {
+    background-color: #195f96;
+}
+
+.btnLimpar {
+    background-color: #e7eef5;
+    color: #173b5c;
+}
+
+.btnLimpar:hover {
+    background-color: #d4e1ed;
+}
+

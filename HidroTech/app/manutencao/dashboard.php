@@ -1,11 +1,9 @@
 <?php session_start();
-    require_once("../../includes/dao/MedicaoDAO.php");
-    $medicaoDAO = new MedicaoDAO();
-    $medicao = $medicaoDAO->GetMedicao();
-    $medicao2 = new MedicaoDAO();
+require_once("../../includes/dao/MedicaoDAO.php");
+      $medicaoDAO = new MedicaoDAO();
+      $medicao = $medicaoDAO->GetMedicao();
+      $medicao2 = new MedicaoDAO();
     $medicao2 = $medicaoDAO->Get10Medicao();
-
-
 ?>
 
 <!DOCTYPE html>
@@ -13,16 +11,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Morador</title>
-    <link rel="stylesheet" href="../../assets/css/manutencao/index.css">
+    <title>ADM</title>
+    <link rel="stylesheet" href="../../assets/css/app/index.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <script src="../../assets/js/app/grafico.js" defer></script>
+    <script src="../../assets/js/app/adm.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="mo_body">
 
     <main class="mo_main">
-        <nav class="mo_sidebar">
+        <nav class="    mo_sidebar">
             <div class="mo_logo">
                 <img src="../../assets/img/site/logo_hidrotech_horizontal.png" alt="Logo">
             </div>
@@ -30,7 +29,7 @@
         
                     <li class="mo_nav-item_Active">
                         <div class="DivItem">
-                            <a href="dashboard.php">
+                            <a href="#" onclick="mostrarInicio()">
                                 <span class="mo_icon"><i class="fa-solid fa-house"></i></span>
                                 <span class="mo_text">Início</span>
                             </a>
@@ -59,7 +58,7 @@
             </ul>
         </nav>
         <nav>
-            <div class="conteiner">
+            <div class="conteiner" id="conteudo">
                 <div class="texto">
                     <h1><i class="fa-solid fa-user"></i>Bem Vindo(a), <?php echo $_SESSION['nome'];?>!</h1>
                     <p>Confira o consumo e o status da água do seu prédio.</p>
@@ -83,15 +82,12 @@
                                 </h3>
                             </div>
                     </article>
-                     
                     <article class="article2">
                         <div class="div2_article">
                             <h2>Últimas medições</h2>
                             <canvas id="graficoMedicoes"></canvas>
                         </div>
-                    </article>
-                    
-                    
+                    </article> 
                 </section>
             </div>
         </nav>

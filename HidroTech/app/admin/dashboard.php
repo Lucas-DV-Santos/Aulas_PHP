@@ -54,6 +54,24 @@ require_once("../../includes/dao/MedicaoDAO.php");
                             </a>
                         </div>
                     </li>
+
+                    <li class="mo_nav-item">
+                        <div class="DivItem">
+                            <a href="Editar.php">
+                                <span class="mo_icon"><i class="fa-solid fa-database"></i></span>
+                                <span class="mo_text">ADM - EDITAR</span>
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="mo_nav-item">
+                        <div class="DivItem">
+                            <a href="Excluir.php">
+                                <span class="mo_icon"><i class="fa-solid fa-database"></i></span>
+                                <span class="mo_text">ADM - EXCLUIR</span>
+                            </a>
+                        </div>
+                    </li>
         
             </ul>
         </nav>

@@ -10,9 +10,9 @@ Class UsuarioDAO{
 
     public function listar(){
         // Select no banco de dados
-        $sql = "SELECT * FROM usuarios";
+        $sql = "SELECT * FROM usuario";
         $comando = $this->conexao->query($sql);
-        return $comando->fetchAll();
+        return $comando->fetchAll(PDO::FETCH_ASSOC);
     }
 
     public function login($email, $senha, $nome){
@@ -48,6 +48,29 @@ Class UsuarioDAO{
 
         return $comando->execute();
     
+}
+
+public function procurarID($id){
+    $sql = "SELECT * FROM usuario WHERE id = :id";
+
+    $comando = $this->conexao->prepare($sql);
+    $comando->bindValue(":id", $id);
+    $comando->execute();
+
+    return $comando->fetch(PDO::FETCH_ASSOC);
+}
+
+public function atualizar($id, $nome, $email, $senha, $acesso) {
+    $sql = "UPDATE usuario SET nome = :nome, email = :email, senha = :senha, acesso = :acesso WHERE id = :id";
+    
+    $stmt = $this->conexao->prepare($sql); 
+    $stmt->bindValue(':id', $id);
+    $stmt->bindValue(':nome', $nome);
+    $stmt->bindValue(':email', $email);
+    $stmt->bindValue(':senha', $senha); 
+    $stmt->bindValue(':acesso', $acesso);
+    
+    return $stmt->execute();
 }
 }
 ?>

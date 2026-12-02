@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
 </head>
 <body>
     <header class="cabecalho">
@@ -28,8 +29,17 @@
             <canvas class="particulas"></canvas>
         </section>
         <section class="sensor">
+            <model-viewer
+                class="modelo3d"
+                src="sensor_de_distancia_ultrassonico.glb"
+                alt="Modelo 3D de um sensor de distância ultrassônico"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="1">
+            </model-viewer>
+
             <div class="ultrassonico">
-                <img src="assets/img/site/sensor_ultassonico.png" alt="">
                 <p><em>Utilizando sensores ultrassônicos que medem a distância entre o dispositivo e a superfície da água, permitindo acompanhar continuamente o nível do reservatório!!!</em></p>
             </div>
         </section>
