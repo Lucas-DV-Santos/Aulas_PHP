@@ -43,7 +43,7 @@ if (isset($_POST['usuario'])) {
         
                     <li class="mo_nav-item_Active">
                         <div class="DivItem">
-                            <a href="#" onclick="mostrarInicio()">
+                            <a href="dashboard.php">
                                 <span class="mo_icon"><i class="fa-solid fa-house"></i></span>
                                 <span class="mo_text">Início</span>
                             </a>

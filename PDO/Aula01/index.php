@@ -1,10 +1,13 @@
 <?php
-
+session_start();
+require_once "verificalogin.php";
 require_once "ProdutoDAO.php";
 
 $produto = new ProdutoDAO();
 
 $informacoesProdutos = $produto->listar();
+
+
 
 
 ?>
@@ -17,6 +20,7 @@ $informacoesProdutos = $produto->listar();
     <title>Document</title>
 </head>
 <body>
+    <h1>Olá, <?=$_SESSION["nome"]?></h1>
     <h1>Produtos Cadastrados</h1>
 
     <table border="1">
@@ -64,5 +68,7 @@ $informacoesProdutos = $produto->listar();
     <a href="cadastrar.php">Cadastrar novo produto</a>
     <br><br>
     <a href="cadastrarPedido.php">Cadastrar novo pedido</a>
+    <br><br>
+    <a href="sair.php">Sair</a>
 </body>
 </html>
